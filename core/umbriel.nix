@@ -66,6 +66,7 @@
           pavucontrol
           xdg-desktop-portal-umbriel
           usbutils
+          xrandr
         ];
 
       };
