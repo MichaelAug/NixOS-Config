@@ -1,7 +1,7 @@
 # Validate the standard config without starting or disturbing the compositor:
-#   umbriel validate
+#   umbriel config validate
 # Use `-c` for a custom config path:
-#   umbriel validate -c /path/to/config.toml
+#   umbriel config validate -c /path/to/config.toml
 
 # Complete documentation: https://docs.noctalia.dev/umbriel/
 
@@ -170,4 +170,4 @@ action = "overview-toggle"
 [hot_corners.bottom_right]
 enabled = false
 delay_ms = 500
-action = "spawn:notify-send 'Bottom right'"
+action = "spawn notify-send 'Bottom right'"
