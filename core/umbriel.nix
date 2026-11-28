@@ -10,10 +10,12 @@
     inputs.noctalia.nixosModules.default
     inputs.umbriel.nixosModules.default
     inputs.noctalia-greeter.nixosModules.default
+    inputs.luciole.nixosModules.default
   ];
   programs = {
     umbriel.enable = true;
     noctalia.enable = true;
+    luciole.enable = true;
   };
 
   services = {

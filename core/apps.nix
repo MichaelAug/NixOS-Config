@@ -27,6 +27,7 @@
         gimp
         krita
         blender
+        material-maker
 
         # CLI
         htop
