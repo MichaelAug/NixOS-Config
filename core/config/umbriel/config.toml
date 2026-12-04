@@ -101,7 +101,7 @@ drag_opacity = 0.75                             # Window opacity during a tiled 
 # opt a surface into blur.
 enabled = true                                  # Disable blur and release per-output effect buffers
 optimized = true                                # Reuse one cached background blur per output
-passes = 3                                      # Blur passes, 0-8
+passes = 4                                      # Blur passes, 0-8
 radius = 3                                      # Blur radius, 0-100
 noise = 0.02                                    # Noise overlay, 0.0-1.0
 brightness = 0.9                                # 0.0-2.0
