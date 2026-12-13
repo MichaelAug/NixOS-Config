@@ -6,6 +6,7 @@
 [input]
 middle_click_paste = true                       # Primary-selection paste; applies on reload
 window_drag_toggle = "none"                     # Retarget a window drag: "none", "floating", or "pinned"
+tiled_edge_resize = true                        # Resize tiled windows by dragging their edges or gaps
 
 [input.keyboard]
 repeat_rate = 25                                # Key repeats per second, 0-1000
